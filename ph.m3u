@@ -62,9 +62,15 @@ http://136.239.173.2:6610/001/2/ch00000090990000001089/manifest.mpd?AuthInfo=v87
 #EXTINF:29,SMNI (720p)
 #EXTVLCOPT:network-caching=1000
 https://stream.kdlc.click/hls/0/stream.m3u8
+#EXTINF:56,NICK JR
+#EXTVLCOPT:network-caching=1000
+http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
 #EXTINF:54,Aniplus Asia (720p) [Geo-blocked]
 #EXTVLCOPT:network-caching=1000
 https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
+#EXTINF:57,History
+#EXTVLCOPT:network-caching=1000
+http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
 #EXTINF:0,INC TV
 #EXTVLCOPT:network-caching=1000
 https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_f5ac22b0566511f0805217b960326aaa/rewind-1800.m3u8
