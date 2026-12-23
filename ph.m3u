@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:54,A2Z
+#EXTINF:90,A2Z
 #EXTVLCOPT:network-caching=1000
 http://136.239.173.2:6610/001/2/ch00000090990000001087/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqHRrK8UUahwItHhKpXgPXKytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001176&contentid=ch00000000000000001176&videoid=ch00000090990000001087&recommendtype=0&userid=1287297673984&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=U4DB4Z0H2EXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:0,ALLTV
@@ -44,6 +44,9 @@ http://136.239.173.26:6610/001/2/ch00000090990000001178/manifest.mpd?AuthInfo=v8
 #EXTINF:55,Disney Channel
 #EXTVLCOPT:network-caching=1000
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+#EXTINF:56,NICK JR
+#EXTVLCOPT:network-caching=1000
+http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
 #EXTINF:36,PBO
 #EXTVLCOPT:network-caching=1000
 http://136.239.173.10:6610/001/2/ch00000090990000001078/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq9SZLE5HgafIcQ2VcLQB9EytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001137&contentid=ch00000000000000001137&videoid=ch00000090990000001078&recommendtype=0&userid=1302493816250&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=52Y01DLD7HXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
@@ -62,15 +65,12 @@ http://136.239.173.2:6610/001/2/ch00000090990000001089/manifest.mpd?AuthInfo=v87
 #EXTINF:29,SMNI (720p)
 #EXTVLCOPT:network-caching=1000
 https://stream.kdlc.click/hls/0/stream.m3u8
-#EXTINF:56,NICK JR
-#EXTVLCOPT:network-caching=1000
-http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
-#EXTINF:54,Aniplus Asia (720p) [Geo-blocked]
-#EXTVLCOPT:network-caching=1000
-https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
 #EXTINF:57,History
 #EXTVLCOPT:network-caching=1000
 http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
+#EXTINF:54,Aniplus Asia (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
 #EXTINF:0,INC TV
 #EXTVLCOPT:network-caching=1000
 https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_f5ac22b0566511f0805217b960326aaa/rewind-1800.m3u8
